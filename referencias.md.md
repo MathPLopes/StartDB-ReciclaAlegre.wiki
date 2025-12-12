@@ -16,6 +16,7 @@ Nessa seção trarei as principais fontes de referência que utilizamos para des
 11. https://www.udemy.com/course/restful-apis-do-0-a-nuvem-com-springboot-e-docker/ - Curso de Spring Boot e Docker, realizado pelo Cristian.
 12. https://github.com/Dutkercz/REST-with-spring-boot-and-java - Projeto usado de referência em diversos momentos para o backend, do repositório do próprio membro Cristian, baseado no curso da ref 11.
 13. https://www.udemy.com/course/java-curso-completo/?utm_campaign=Search_DSA_Beta_Prof_la.PT_cc.BR_Subs&utm_source=google&utm_medium=paid-search&portfolio=Brazil&utm_audience=mx&utm_tactic=nb&utm_term=&utm_content=g&funnel=Conversion&test=&gad_source=1&gad_campaignid=23011142365&gbraid=0AAAAADROdO3-qyfmdHnw_eZREiUFNX6-B&gclid=Cj0KCQiA9OnJBhD-ARIsAPV51xPykXaVxYtYo-pbaoUsESjW3pZew0bhQ8UrUgii7FXSycKZp1Ou0gcaApSJEALw_wcB&couponCode=PMNVD2025 - Curso focado em Java, realizado pelo Cristian.
+14. https://github.com/gherkin-by-example/java-cucumber/tree/main/src/test/resources/br/masmangan/beecrowd - Referências para criação de especificações em Gherkin.
 
 
 
