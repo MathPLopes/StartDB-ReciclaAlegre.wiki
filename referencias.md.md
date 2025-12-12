@@ -1,3 +1,4 @@
+[Retornar a Home](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki)  
 ## Referências e agradecimentos
 Nessa seção trarei as principais fontes de referência que utilizamos para desenvolver a aplicação e agradecimentos.
 
