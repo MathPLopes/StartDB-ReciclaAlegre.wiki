@@ -1,5 +1,5 @@
 [Retornar a Home](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki)  
-## Colaboradores do Projeto
+## :family: Colaboradores do Projeto
 Essa seção contém informações sobre os membros do grupo de trabalho e colaboradores do projeto Recicla Alegre.
 
 Como equipe nos organizamos inicialmente na seguinte forma:
