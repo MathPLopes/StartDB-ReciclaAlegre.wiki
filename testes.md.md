@@ -16,14 +16,15 @@ Foram feitos testes de uso da aplicação nos seguintes browsers:
 
 ---
 
-### Teste Gherkin
-
-1. Criamos uma especificação no modelo Gherkin para [testar](teste1.md) a adição de materiais na solicitação de coleta por um usuário gerador, como foi ensinado em aula.  
-2. Também criamos uma outra especificação para quando o usuário [coletor](teste3.md) tentar criar uma solicitação, não ser possível concluir a mesma.  
-
 ### Teste Manual
 
-Criamos um [teste manual](teste2.md), seguindo o proposto no material das aulas, para cadastro de um usuário em nossa aplicação.
+Criamos um [teste manual](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki/teste2.md), seguindo o proposto no material das aulas, para cadastro de um usuário em nossa aplicação.  
+Também foi criado um teste para [login](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki/teste4.md).  
+
+### Teste Gherkin
+
+1. Criamos uma especificação no modelo Gherkin para [testar](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki/teste1.md) a adição de materiais na solicitação de coleta por um usuário gerador, como foi ensinado em aula.  
+2. Também criamos uma outra especificação para quando o usuário [coletor](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki/teste3.md) tentar criar uma solicitação, não ser possível concluir a mesma.  
 
 ### Pontos de Melhoria/Issues
 Ao testar a aplicação, percebemos que não demos o devido tratamento na informação relacionada ao peso do material quando exibida na lista de solicitações, como pode ser visto na [seguinte issue](https://github.com/MathPLopes/StartDB-ReciclaAlegre/issues/60), estaremos buscando uma solução para tornar esse campo intuitivo e informativo para o usuário final da aplicação.
