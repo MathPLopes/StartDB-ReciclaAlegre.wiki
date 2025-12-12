@@ -3,9 +3,7 @@ Nessa seção explicaremos como se deu o processo de desenvolvimento do projeto,
 
 #### O desafio técnico
 Na primeira etapa do processo de desenvolvimento recebemos o desafio da DB com o tema de Sustentabilidade e Reciclagem.
-![ContextualizaçãoDesafio](
-<img width="570" height="458" alt="contextDesafio" src="https://github.com/user-attachments/assets/ecfd4b0c-8c06-49a7-8c3a-328c7ab2388f" />
-)
+![ContextualizaçãoDesafio](https://i.ibb.co/N6dR01pL/context-Desafio.png)  
 Nos foi fornecido uma série de informações para a realização do trabalho e foi deixado ao cargo dos alunos a decisão de como formar os grupos (compostos por 3 membros).
 Inicialmente nosso [grupo](./colaboradores.md) era formado por Cristian, Joyce e Matheus, mas ao final do desafio o Lucas entrou no programa e foi acolhido em nossa equipe, o que se provou de grande importância ao trazer seu conhecimento principalmente no Frontend, nos ajudando muito.
 
@@ -15,25 +13,17 @@ Dentre as referências que adotamos para extrair idéias para nossa aplicação,
 Discutindo ideias decidimos por criar um aplicativo que atue na intermediação entre geradores de resíduos e coletores, e partimos para a primeira tentativa, fazendo um levantamento de requisitos e criando diagramas para tentar guiar nosso projeto.
 
 ---
-![Levantamento de Requisitos v1](
-<img width="584" height="747" alt="ColetaDeRequisitos_v1" src="https://github.com/user-attachments/assets/04a5cd2e-dfb9-4f82-9052-2f53abb52e15" />
-)
+![Levantamento de Requisitos v1](https://i.ibb.co/gn0zXhF/Coleta-De-Requisitos-v1.png)
 
 ---
-![Diagrama de Classes v1](
-<img width="1283" height="851" alt="DiagramaDeClasses_v1" src="https://github.com/user-attachments/assets/4153629b-dd2c-4e73-826c-b253f353caab" />
-)
+![Diagrama de Classes v1](https://i.ibb.co/ZsjJ2yq/Diagrama-De-Classes-v1.png)
 
 ---
-![Diagrama de Caso de Uso v1](
-<img width="677" height="511" alt="DiagramaCasoDeUso_v1" src="https://github.com/user-attachments/assets/762d9fcf-dd66-40b0-8e10-05504286de40" />
-)
+![Diagrama de Caso de Uso v1](https://i.ibb.co/WW2B4vng/Diagrama-Caso-De-Uso-v1.png)
 
 ---
 Esboço inicial durante planejamento do projeto (descartado)
-![Esboço de paginas](
-<img width="1853" height="701" alt="esboco_telas_1" src="https://github.com/user-attachments/assets/cc413301-cd11-4a54-8771-ba3704a041e8" />
-)
+![Esboço de paginas](https://i.ibb.co/bRKP1jLD/esboco-telas-1.png)
 
 #### Backend
 Com o planejamento pronto, demos inicio ao processo de desenvolvimento do backend, deixarei para expor as informações mais tecnicas [nesse documento](backend.md), mas ao colocarmos a mão no codigo e criarmos toda a estrutura de pastas e classes necessárias para o projeto, percebemos que nossa abordagem inicial precisava de ajustes em relação ao seus escopo e classes, considerando isso repensamos o projeto e adotamos uma versão 2.0.0 onde deixamos mais enxuta as classes de entidade de forma a facilitar a implementação e tornar menos propenso a erros nosso código(o que ainda acabou se mostrando desafiador).
@@ -43,19 +33,13 @@ O Lucas por sua chegada tardia e foco em concluir o frontend não pode contribui
 ---
 
 Versão 2.0.0 do projeto
-![Diagrama de Classes v2](
-<img width="1280" height="695" alt="DiagramaDeClasses_v2" src="https://github.com/user-attachments/assets/b277104e-0d35-4587-b09e-1fc883ac8ec4" />
-)
+![Diagrama de Classes v2](https://i.ibb.co/8gMR3ZHv/Diagrama-De-Classes-v2.png)
 
 ---
-![Diagrama de Caso de Uso v2](
-<img width="676" height="511" alt="DiagramaCasoDeUso_v2_1" src="https://github.com/user-attachments/assets/96bcb2f1-a328-4507-b8da-310b27068a7e" />
-)
+![Diagrama de Caso de Uso v2](https://i.ibb.co/QFcHyzxp/Diagrama-Caso-De-Uso-v2-1.png)
 
 ---
-![Sketch de fluxo dos endpoints](
-<img width="1800" height="754" alt="sketch_fluxo_endpoints" src="https://github.com/user-attachments/assets/9cbd611b-8c04-4b87-858f-5bc110bf938a" />
-)
+![Sketch de fluxo dos endpoints](https://i.ibb.co/Kx3z5GRz/sketch-fluxo-endpoints.png)
 
 ---
 
