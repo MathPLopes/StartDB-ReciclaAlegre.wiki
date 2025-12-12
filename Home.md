@@ -1,6 +1,7 @@
 # :recycle: Projeto Recicla Alegre :recycle:
 O ReciclAlegre é uma aplicação web criada para aproximar geradores de resíduos e coletores, tornando o descarte de recicláveis mais simples, acessível e sustentável.
-O Projeto em sua release atual conta com funcionalidades basicas de cadastro de usuário e solicitações de coleta.
+O Projeto em sua release atual conta com funcionalidades basicas de cadastro de usuário e solicitações de coleta.  
+Versão 2.0.0
 
 ## :floppy_disk: Tecnologias Adotadas
 
@@ -23,8 +24,8 @@ Antes de rodar o projeto, verifique se você tem as seguintes ferramentas instal
 - [Git](https://help.github.com/articles/set-up-git) - Alguma ferramenta de linha de comando para uso do Git
 
 #### Extensões recomendadas no VScode
-![ExtensionPackForJava](./imagens/ExtensionPackForJava.png) 
-![SpringBootExtensionPack](./imagens/SpringBootExtensionPack.png)
+![ExtensionPackForJava](https://i.ibb.co/QvBjPtYG/Extension-Pack-For-Java.png) 
+![SpringBootExtensionPack](https://i.ibb.co/d41VJZ7W/Spring-Boot-Extension-Pack.png)
 
 
 ## :arrow_forward: Rodando a aplicação localmente
@@ -85,7 +86,7 @@ Caso precise de maiores detalhes sobre como configurar as propriedades de aplica
   - **Username**: sa
   - **Password**: deixar em branco
 
-![H2Console](./imagens/h2console.png)
+![H2Console](https://i.ibb.co/TxBqypcY/h2console.png)
 
 #### Usando e acessando o MySql
 - Mofique o perfil no arquivo ```application.properties``` para o MySql (homolog)
