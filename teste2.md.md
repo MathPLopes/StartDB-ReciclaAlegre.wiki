@@ -1,3 +1,5 @@
+[Retornar a testes](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki/testes.md)  
+[Retornar a Home](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki)  
 ## Teste Manual
 
 #### Teste para cadastro de usuário.  
