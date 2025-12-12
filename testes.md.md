@@ -23,3 +23,6 @@ Foram feitos testes de uso da aplicação nos seguintes browsers:
 ### Teste Manual
 
 Criamos um [teste manual](teste2.md), seguindo o proposto no material das aulas, para cadastro de um usuário em nossa aplicação.
+
+### Pontos de Melhoria/Issues
+Ao testar a aplicação, percebemos que não demos o devido tratamento na informação relacionada ao peso do material quando exibida na lista de solicitações, como pode ser visto na [seguinte issue](https://github.com/MathPLopes/StartDB-ReciclaAlegre/issues/60), estaremos buscando uma solução para tornar esse campo intuitivo e informativo para o usuário final da aplicação.
