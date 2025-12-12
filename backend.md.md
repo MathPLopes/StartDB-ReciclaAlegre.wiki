@@ -25,6 +25,8 @@ Utilizando o ***Spring Initializer*** no VScode criamos um projeto com as seguin
   - SpringDoc OpenApi (Documentação com Swagger UI)
   - **Lombok-MapStruct Binding** (Para prevenir erros entre as dependências)
   - MySql Driver (Conexão com banco de dados MySql)
+  - Flyway-Core
+  - Flyway-MySql
 
 Optamos por utilizar **Java 17** por estabilidade e maior experiência com o uso da mesma por parte da equipe.
 
