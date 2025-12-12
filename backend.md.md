@@ -30,7 +30,8 @@ Utilizando o ***Spring Initializer*** no VScode criamos um projeto com as seguin
 
 Optamos por utilizar **Java 17** por estabilidade e maior experiência com o uso da mesma por parte da equipe.
 
-A estrutura de diretorios seguiu um padrão em camadas típico, separando a responsabilidade em cada pacote.
+A estrutura de diretorios seguiu um padrão em camadas típico, separando a responsabilidade em cada pacote.  
+![diretorio](https://i.ibb.co/23NXdvfR/diretorios-backend.png)  
 
 Durante o desenvolvimento encontramos determinados bugs em certas dependências as quais reportaremos [aqui](desafios.md) , o que em algumas ocasiões se mostraram desafiadores de corrigir por uma falta de conhecimento e experiência com a configuração do arquivo de dependências, o que também se mostrou educativo.
 
