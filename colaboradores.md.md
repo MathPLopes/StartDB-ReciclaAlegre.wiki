@@ -30,6 +30,8 @@ Sou de Recife/PE, tenho 19 anos, curso ciências da computação na Uninassau - 
 ---
 
 #### Lucas Arend Maciel
+29 anos, natural de Santa Maria, morando em Cachoeira do Sul. Atuei por 8 anos como técnico de informática no Exército. Sou formado em Sistemas de Informação e atualmente curso Segurança de Sistemas. Estou em transição para a carreira de programação e atuo como bolsista no programa de estágio da [StartDB](https://start.db.tec.br/).  
+
 [GitHub](https://github.com/LucasArend) | [LinkedIn](https://www.linkedin.com/in/lucas-arend-maciel-ti/)
 
 ---
