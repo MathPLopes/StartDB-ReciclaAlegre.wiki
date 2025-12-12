@@ -29,4 +29,6 @@ Foram feitos testes de uso da aplicação nos seguintes browsers:
 ### Pontos de Melhoria/Issues
 Ao testar a aplicação, percebemos que não demos o devido tratamento na informação relacionada ao peso do material quando exibida na lista de solicitações, como pode ser visto na [seguinte issue](https://github.com/MathPLopes/StartDB-ReciclaAlegre/issues/60), estaremos buscando uma solução para tornar esse campo intuitivo e informativo para o usuário final da aplicação.  
 
-Também encontramos diferenças na estilização de determinados componentes da aplicação, o que acaba quebrando a padronização visual do projeto, uma [issue](https://github.com/MathPLopes/StartDB-ReciclaAlegre/issues/61) foi aberta para apontar esse erro e solicitar uma modificação.
+Também encontramos diferenças na estilização de determinados componentes da aplicação, o que acaba quebrando a padronização visual do projeto, uma [issue](https://github.com/MathPLopes/StartDB-ReciclaAlegre/issues/61) foi aberta para apontar esse erro e solicitar uma modificação.  
+
+Pensando em continuar a melhorar a documentação, deixando informativo e detalhado para quem precisar consultar o projeto, foi criada [essa issue](https://github.com/MathPLopes/StartDB-ReciclaAlegre/issues/62).
