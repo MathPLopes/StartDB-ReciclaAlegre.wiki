@@ -1,5 +1,5 @@
 [Retornar a Home](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki)  
-## Processo de Desenvolvimento do Projeto
+## :computer: Processo de Desenvolvimento do Projeto
 Nessa seção explicaremos como se deu o processo de desenvolvimento do projeto, desde a sua concepção até a conclusão.
 
 #### O desafio técnico
