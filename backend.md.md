@@ -1,5 +1,5 @@
 [Retornar a Home](https://github.com/MathPLopes/StartDB-ReciclaAlegre/wiki)  
-## O Backend
+## :vertical_traffic_light: O Backend
 Como mostrado na seção de processo, o backend iniciou com uma versão diferente mas foi descartada para reduzir o escopo e a complexidade de codigo.
 Mesmo após a refatoração, percebemos de forma tardia que adotar uma versão mais simplificada e construir camadas de complexidade após um MVP teria provavelmente sido uma forma melhor de conduzir o desenvolvimento.
 
