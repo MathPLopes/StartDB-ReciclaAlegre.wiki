@@ -16,6 +16,7 @@ Todos tentariam participar de alguma forma em todas as atividades para desenvolv
 
 
 #### Cristian Dutkercz
+Moro em Dom Pedrito-RS, tenho 33 anos. Em 2024 iniciei meus estudos na área de tecnologia juntamente com minha formação em Análise e Desenvolvimento de Sistemas. Entre as diversas áreas a que mais me aproximei e me desenvolvi foi o desenvolvimento backend em Java. Como bolsista da [DB](https://db.tec.br/) em parceria com a [TecnoPuc](https://tecnopuc.pucrs.br/) estou tendo minha primeira oportunidade para aprender e trocar experiências com excelentes profissionais e colegas do programa [StartDB](https://start.db.tec.br/).  
 
 [GitHub](https://github.com/Dutkercz) | [LinkedIn](https://www.linkedin.com/in/cristiandutkercz/)
 
